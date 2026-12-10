@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="620" viewBox="0 0 620 620" role="img" aria-labelledby="title">
+  <title id="title">Abstract illustration of a synthetic cell membrane</title>
+  <defs>
+    <radialGradient id="core"><stop stop-color="#b9ffd9" stop-opacity=".26"/><stop offset=".46" stop-color="#74f6d2" stop-opacity=".1"/><stop offset="1" stop-color="#74f6d2" stop-opacity="0"/></radialGradient>
+    <linearGradient id="rim" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#9df9db"/><stop offset=".49" stop-color="#53c9c4"/><stop offset="1" stop-color="#ff9a79"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="13"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <circle cx="310" cy="310" r="290" fill="url(#core)"/>
+  <g fill="none" stroke="#77e9d2" stroke-opacity=".13">
+    <circle cx="310" cy="310" r="282"/><circle cx="310" cy="310" r="228"/><circle cx="310" cy="310" r="168"/>
+    <path d="M22 310h576M310 22v576M106 106l408 408M514 106 106 514"/>
+  </g>
+  <circle cx="310" cy="310" r="190" fill="#09333a" fill-opacity=".72"/>
+  <circle cx="310" cy="310" r="190" fill="none" stroke="#65edcf" stroke-width="26" opacity=".24" filter="url(#glow)"/>
+  <circle cx="310" cy="310" r="190" fill="none" stroke="#2e8b8c" stroke-width="19" opacity=".48"/>
+  <circle cx="310" cy="310" r="190" fill="none" stroke="url(#rim)" stroke-width="4"/>
+  <circle cx="310" cy="310" r="178" fill="none" stroke="#c8fff0" stroke-opacity=".42" stroke-width="1.5" stroke-dasharray="3 7"/>
+  <path d="M135 236c21-63 66-101 121-117" fill="none" stroke="#baffdf" stroke-width="8" stroke-linecap="round" opacity=".75"/>
+  <path d="M424 157c53 42 79 92 77 165" fill="none" stroke="#ff9b7a" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+  <path d="M392 467c-47 27-94 36-143 22" fill="none" stroke="#84eacb" stroke-width="8" stroke-linecap="round" opacity=".78"/>
+  <g fill="none" stroke="#a9f6e5" stroke-opacity=".45" stroke-width="2">
+    <circle cx="264" cy="269" r="52"/><circle cx="373" cy="341" r="37"/><circle cx="284" cy="383" r="21"/>
+  </g>
+  <g fill="#9df9db">
+    <circle cx="254" cy="258" r="7"/><circle cx="287" cy="296" r="4"/><circle cx="368" cy="335" r="5"/>
+    <circle cx="273" cy="382" r="4"/><circle cx="402" cy="251" r="4"/><circle cx="227" cy="347" r="3"/>
+  </g>
+  <g fill="#ffa587">
+    <circle cx="364" cy="349" r="4"/><circle cx="296" cy="368" r="3"/><circle cx="358" cy="238" r="3"/>
+  </g>
+  <g fill="#afffe4" opacity=".7" filter="url(#soft)">
+    <circle cx="171" cy="95" r="3"/><circle cx="472" cy="114" r="4"/><circle cx="537" cy="385" r="3"/><circle cx="144" cy="469" r="4"/>
+  </g>
+  <path d="M40 118h116M40 118v55M464 501h116M580 446v55" fill="none" stroke="#8be7d4" stroke-opacity=".5" stroke-width="1"/>
+  <circle cx="310" cy="310" r="247" fill="none" stroke="#71e9d1" stroke-opacity=".25" stroke-width="1" stroke-dasharray="4 11"/>
+</svg>
