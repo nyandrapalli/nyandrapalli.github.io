@@ -23,6 +23,8 @@ test('homepage offers a usable research CV and correct contact route', async () 
   assert.match(html, /id="experience"/i);
   assert.match(html, /id="art-science"/i);
   assert.match(html, /Real-world application possibilities/i);
+  assert.match(html, /10\.3390\/pharmaceutics18050527/i);
+  assert.match(html, /10\.3390\/pharmaceutics16060707/i);
   assert.match(html, /player\.vimeo\.com\/video\/386217586/i);
   assert.match(html, /youtube\.com\/embed\/dX0aPW22ZoQ/i);
   assert.doesNotMatch(html, /Your Name|GitHub University|Red Brick University|email@email\.com/i);
@@ -32,9 +34,11 @@ test('homepage offers a usable research CV and correct contact route', async () 
 test('selected publications have real DOI destinations', async () => {
   const html = await file('publications.html');
   const dois = [...html.matchAll(/href="https:\/\/doi\.org\/([^"]+)"/g)];
-  assert.ok(dois.length >= 11, `Expected at least eleven DOI links, found ${dois.length}`);
+  assert.ok(dois.length >= 13, `Expected at least thirteen DOI links, found ${dois.length}`);
   assert.ok(dois.some(([, doi]) => doi === '10.1038/s41467-026-68997-x'));
   assert.ok(dois.some(([, doi]) => doi === '10.1016/j.tibtech.2025.03.009'));
+  assert.ok(dois.some(([, doi]) => doi === '10.3390/pharmaceutics18050527'));
+  assert.ok(dois.some(([, doi]) => doi === '10.3390/pharmaceutics16060707'));
   assert.ok(dois.some(([, doi]) => doi === '10.1039/C8LC01275J'));
   assert.doesNotMatch(html, /Paper Title Number|Journal 1|academicpages\.github\.io/i);
   assert.doesNotMatch(html, /\u2014/);
