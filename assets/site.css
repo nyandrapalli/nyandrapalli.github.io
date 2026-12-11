@@ -139,39 +139,10 @@ button { font: inherit; cursor: pointer; }
 .research-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1rem; }
 .research-card { display: flex; flex-direction: column; min-height: 34rem; padding: 1rem 1.3rem 1.8rem; border: 1px solid #cadbd7; background: #f9fbfa; transition: transform .3s ease, box-shadow .3s ease; }
 .research-card:hover { transform: translateY(-7px); box-shadow: 0 22px 45px rgba(10,45,48,.09); }
-.card-art { position: relative; height: 13.5rem; overflow: hidden; margin: -.1rem -.65rem 2rem; background: #cfe5df; }
-.card-art::before, .card-art::after, .card-art span, .card-art i, .card-art b { position: absolute; display: block; content: ""; }
-.art-cell { background: radial-gradient(circle at 55% 55%, #a9e8d4, #265b60 66%, #0c303b); }
-.art-cell::before { width: 11rem; height: 11rem; left: calc(50% - 5.5rem); top: 1.2rem; border: .7rem double #b8ffdf; border-radius: 50%; box-shadow: 0 0 20px #81edd2, inset 0 0 32px #42bea9; animation: cardCellUndulate 6.5s ease-in-out infinite; }
-.art-cell::after { width: 3rem; height: 3rem; left: 54%; top: 35%; border: 2px solid #d5fff1; border-radius: 50%; box-shadow: -3rem 2rem 0 -1rem #cfffe9; animation: cardSubOrbit 8.5s ease-in-out infinite; }
-.art-flow { background: #0c3841; }
-.art-flow::before { inset: -2rem; background: repeating-linear-gradient(90deg, transparent 0 2.4rem, #7be8cd33 2.4rem 2.48rem); transform: skewX(-25deg); animation: channelShimmer 12s linear infinite; }
-.art-flow::after { width: 13rem; height: 5rem; left: calc(50% - 6.5rem); top: 4.2rem; border: 1px solid #a4f5d9; border-radius: 2.5rem; box-shadow: 0 0 30px #4fc4bd77; }
-.art-flow span, .art-flow i, .art-flow b { z-index: 1; top: 5.85rem; width: 1.7rem; height: 1.7rem; border: 3px solid #aefce2; border-radius: 50%; background: #83d9ca66; }
-.art-flow span { left: 25%; }
-.art-flow i { left: 49%; }
-.art-flow b { left: 72%; }
-@media (prefers-reduced-motion: no-preference) {
-  .art-flow span, .art-flow i, .art-flow b { left: -2.2rem; animation: dropletStream 4.2s linear infinite; will-change: transform, opacity; }
-  .art-flow span { animation-delay: 0s; }
-  .art-flow i { animation-delay: -1.4s; }
-  .art-flow b { animation-delay: -2.8s; }
-}
-.art-membrane { background: radial-gradient(circle at 50% 70%, #bdcfe1, #3b7281 55%, #0a2939); }
-.art-membrane::before { width: 125%; height: 12rem; left: -12%; top: 3rem; border: 1rem double #b3ffe2; border-radius: 50%; transform: rotate(-20deg); box-shadow: 0 0 30px #99e4db99; animation: membraneFlex 7.5s ease-in-out infinite; }
-.art-membrane::after { width: 5rem; height: 5rem; left: 40%; top: 3.5rem; border: 2px dotted #e8ffef; border-radius: 50%; animation: domainGlide 9s ease-in-out infinite; }
-@keyframes cardCellUndulate { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.04, .97); } }
-@keyframes cardSubOrbit { 0%, 100% { transform: translate(0, 0) rotate(0deg); } 50% { transform: translate(-8px, 6px) rotate(16deg); } }
-@keyframes channelShimmer { 0% { background-position: 0 0; } 100% { background-position: 4.96rem 0; } }
-@keyframes dropletStream {
-  0% { transform: translateX(0) scale(.84); opacity: 0; }
-  12% { opacity: 1; }
-  50% { transform: translateX(14.5rem) scale(1.16, .88); opacity: 1; }
-  88% { opacity: 1; }
-  100% { transform: translateX(29rem) scale(.86); opacity: 0; }
-}
-@keyframes membraneFlex { 0%, 100% { transform: rotate(-20deg) scale(1); } 50% { transform: rotate(-16deg) scale(1.03, .97); } }
-@keyframes domainGlide { 0%, 100% { transform: translate(0, 0) rotate(0deg); } 50% { transform: translate(18px, -8px) rotate(35deg); } }
+.card-art { position: relative; height: 13.8rem; overflow: hidden; margin: -.1rem -.45rem 1.85rem; background: #071e27; border: 1px solid #163b45; }
+.card-sim canvas { display: block; width: 100%; height: 100%; }
+.sim-toggle { position: absolute; right: .55rem; top: .55rem; z-index: 2; display: inline-grid; place-items: center; width: 1.75rem; height: 1.75rem; padding: 0; border: 1px solid rgba(145,242,211,.35); border-radius: 50%; background: rgba(7,26,35,.72); color: var(--mint); font-size: .58rem; line-height: 1; transition: background .2s, border-color .2s; }
+.sim-toggle:hover { background: rgba(18,58,64,.92); border-color: var(--mint); }
 .card-index { margin-bottom: .9rem; color: #246864; font-family: ui-monospace, Consolas, monospace; font-size: .7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
 .research-card h3 { margin-bottom: .85rem; font-family: var(--serif); font-size: clamp(1.85rem, 2.3vw, 2.55rem); font-weight: 400; letter-spacing: -.035em; }
 .research-card p:not(.card-index) { margin-bottom: 1.4rem; color: var(--muted); font-size: .95rem; }
