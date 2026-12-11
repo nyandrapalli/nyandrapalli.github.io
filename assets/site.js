@@ -26,3 +26,45 @@ document.querySelectorAll('.mobile-nav a').forEach((link) => {
     if (menu) menu.open = false;
   });
 });
+
+// Thematic filter for publications.html
+const filterBar = document.querySelector('[data-pub-filters]');
+if (filterBar) {
+  const buttons = Array.from(filterBar.querySelectorAll('button[data-filter]'));
+  const sections = Array.from(document.querySelectorAll('.publication-section'));
+  const entries = Array.from(document.querySelectorAll('.publication-entry'));
+  const status = document.querySelector('[data-filter-status]');
+
+  const applyFilter = (category) => {
+    let visibleCount = 0;
+    entries.forEach((entry) => {
+      const tags = (entry.getAttribute('data-tags') || '').split(/\s+/).filter(Boolean);
+      const match = category === 'all' || tags.includes(category);
+      entry.hidden = !match;
+      if (match) visibleCount += 1;
+    });
+
+    sections.forEach((section) => {
+      const anyVisible = Array.from(section.querySelectorAll('.publication-entry')).some((el) => !el.hidden);
+      section.hidden = !anyVisible;
+    });
+
+    buttons.forEach((btn) => {
+      const active = btn.getAttribute('data-filter') === category;
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+
+    if (status) {
+      status.textContent = 'Showing ' + visibleCount + ' of ' + entries.length + ' selected publications.';
+    }
+  };
+
+  buttons.forEach((btn) => {
+    btn.addEventListener('click', () => applyFilter(btn.getAttribute('data-filter') || 'all'));
+  });
+}
+
+// Print / Save as PDF trigger on CV page
+document.querySelectorAll('[data-print-cv]').forEach((btn) => {
+  btn.addEventListener('click', () => window.print());
+});
