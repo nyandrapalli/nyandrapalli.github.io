@@ -36,6 +36,7 @@ if (!reducedMotion && 'IntersectionObserver' in window) {
     '.agenda-list > div',
     '.paper',
     '.experience-row',
+    '.art-card',
     '.competency-card',
     '.cv-item'
   ];

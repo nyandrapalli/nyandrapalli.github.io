@@ -21,6 +21,10 @@ test('homepage offers a usable research CV and correct contact route', async () 
   assert.match(html, /href="cv\.html"/i);
   assert.match(html, /id="research"/i);
   assert.match(html, /id="experience"/i);
+  assert.match(html, /id="art-science"/i);
+  assert.match(html, /Real-world application possibilities/i);
+  assert.match(html, /player\.vimeo\.com\/video\/386217586/i);
+  assert.match(html, /youtube\.com\/embed\/dX0aPW22ZoQ/i);
   assert.doesNotMatch(html, /Your Name|GitHub University|Red Brick University|email@email\.com/i);
   assert.doesNotMatch(html, /\u2014/);
 });
