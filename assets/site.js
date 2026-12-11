@@ -848,6 +848,7 @@ if (simContainers.length) {
     } else {
       window.addEventListener('resize', resize);
     }
+    window.addEventListener('load', resize);
     resize();
 
     if (toggle) {
