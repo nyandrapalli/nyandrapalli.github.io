@@ -63,9 +63,13 @@ test('visual treatment has accessible motion and print fallbacks', async () => {
   assert.match(css, /:focus-visible/);
 });
 
-test('SEO crawler files exist', async () => {
+test('SEO crawler files and custom domain CNAME exist', async () => {
+  const cname = (await file('CNAME')).trim();
   const robots = await file('robots.txt');
   const sitemap = await file('sitemap.xml');
-  assert.match(robots, /Sitemap:\s*https:\/\/nyandrapalli\.github\.io\/sitemap\.xml/i);
-  assert.match(sitemap, /https:\/\/nyandrapalli\.github\.io\/cv\.html/i);
+  const artRedirect = await file('art-science/index.html');
+  assert.equal(cname, 'www.yandrapallilab.org');
+  assert.match(robots, /Sitemap:\s*https:\/\/www\.yandrapallilab\.org\/sitemap\.xml/i);
+  assert.match(sitemap, /https:\/\/www\.yandrapallilab\.org\/cv\.html/i);
+  assert.match(artRedirect, /#art-science/);
 });

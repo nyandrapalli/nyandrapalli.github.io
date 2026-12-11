@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nyandrapalli.github.io/sitemap.xml
+Sitemap: https://www.yandrapallilab.org/sitemap.xml
